@@ -7,7 +7,10 @@ $ npm start
 
 ### Deployment
 
+Whenever a new macOS executable should be packaged, just call:
+
 ```bash
-$ npm install
 $ npm run package:mac
 ```
+
+Then, in order to publish a new auto-update release, checkout https://github.com/thomasbrueggemann/paperless-desktop/wiki/Deploy-new-Auto-Update-Version
